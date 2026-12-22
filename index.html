@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="游皓天的個人介紹頁面，分享興趣與專長。">
+  <title>游皓天｜個人介紹</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #252724;
+      --muted: #777b73;
+      --line: #e8e9e4;
+      --paper: #fafaf8;
+      --accent: #8b927f;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", sans-serif;
+      line-height: 1.8;
+      letter-spacing: .04em;
+    }
+    .wrap { width: min(900px, calc(100% - 48px)); margin: 0 auto; }
+    header {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 28px 0; border-bottom: 1px solid var(--line);
+      font-size: 13px; color: var(--muted);
+    }
+    .brand { color: var(--ink); font-weight: 600; letter-spacing: .12em; }
+    nav { display: flex; gap: 26px; }
+    nav a { color: inherit; text-decoration: none; }
+    nav a:hover { color: var(--ink); }
+    .hero { padding: 112px 0 105px; }
+    .eyebrow { color: var(--accent); font-size: 12px; letter-spacing: .2em; }
+    h1 { margin: 18px 0 12px; font-size: clamp(42px, 8vw, 68px); line-height: 1.2; font-weight: 500; letter-spacing: .08em; }
+    .subtitle { color: var(--muted); font-size: 15px; }
+    .intro { max-width: 510px; margin-top: 34px; color: #60645d; font-size: 15px; }
+    section { padding: 58px 0; border-top: 1px solid var(--line); }
+    .section-head { display: flex; align-items: baseline; gap: 18px; margin-bottom: 30px; }
+    h2 { margin: 0; font-size: 23px; font-weight: 500; letter-spacing: .1em; }
+    .en { color: #a0a49b; font-size: 11px; letter-spacing: .16em; }
+    .items { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+    .item { padding: 22px 24px; border: 1px solid var(--line); background: #fff; }
+    .item strong { display: block; font-size: 16px; font-weight: 500; }
+    .item span { color: var(--muted); font-size: 12px; }
+    .note { margin: 0; color: #60645d; font-size: 15px; }
+    footer { padding: 28px 0 36px; border-top: 1px solid var(--line); color: #9a9e95; font-size: 11px; text-align: center; letter-spacing: .12em; }
+    @media (max-width: 600px) {
+      .wrap { width: min(100% - 36px, 900px); }
+      header { align-items: flex-start; gap: 16px; flex-direction: column; }
+      nav { gap: 20px; }
+      .hero { padding: 82px 0 76px; }
+      section { padding: 44px 0; }
+      .items { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">游皓天</div>
+      <nav aria-label="主要導覽">
+        <a href="#about">關於</a>
+        <a href="#interests">興趣</a>
+        <a href="#skills">專長</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="about" style="border-top:0">
+        <div class="eyebrow">PERSONAL PROFILE</div>
+        <h1>游皓天</h1>
+        <div class="subtitle">簡單生活，認真感受每個日常。</div>
+        <p class="intro">嗨，我是游皓天。喜歡在日常裡探索新事物，也享受音樂與手作帶來的細節和樂趣。這裡是我的簡單介紹。</p>
+      </section>
+
+      <section id="interests">
+        <div class="section-head"><h2>興趣</h2><span class="en">INTERESTS</span></div>
+        <div class="items">
+          <div class="item"><strong>逛街</strong><span>看看新事物，感受生活風格</span></div>
+          <div class="item"><strong>聽歌</strong><span>用音樂陪伴日常時光</span></div>
+        </div>
+      </section>
+
+      <section id="skills">
+        <div class="section-head"><h2>專長</h2><span class="en">SKILLS</span></div>
+        <div class="items">
+          <div class="item"><strong>拉花</strong><span>在咖啡與奶泡之間練習細節</span></div>
+          <div class="item"><strong>寫字</strong><span>享受字體與筆觸的美感</span></div>
+        </div>
+      </section>
+    </main>
+
+    <footer>© <span id="year"></span> 游皓天 · PERSONAL PAGE</footer>
+  </div>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
